@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build output (too big for GitHub)
+build/
+dist/
+build_log*.txt
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private files (not for GitHub)
+*_ORIGINAL_private.*

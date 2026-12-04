@@ -1,0 +1,351 @@
+{
+  "summary": {
+    "setup": "0/1",
+    "steer 2 hands": "4/4",
+    "left / right": "2/2",
+    "steer 1 hand": "3/4",
+    "pedals": "4/4",
+    "gears": "3/3",
+    "extras": "2/2",
+    "quick test": "10/10"
+  },
+  "steps": [
+    {
+      "step": "Hello!",
+      "group": "setup",
+      "ok": false,
+      "reason": "time ran out",
+      "time_s": 40.0,
+      "seen": {
+        "no hands": 1437
+      }
+    },
+    {
+      "step": "Steering wheel",
+      "group": "steer 2 hands",
+      "ok": true,
+      "reason": "done",
+      "time_s": 8.3,
+      "seen": {
+        "no hands": 108,
+        "L:FIST + R:FIST": 107,
+        "R:FIST": 18,
+        "R:relaxed": 13
+      }
+    },
+    {
+      "step": "Turn LEFT",
+      "group": "steer 2 hands",
+      "ok": true,
+      "reason": "done",
+      "time_s": 11.5,
+      "seen": {
+        "L:FIST + R:FIST": 334
+      }
+    },
+    {
+      "step": "Turn RIGHT",
+      "group": "steer 2 hands",
+      "ok": true,
+      "reason": "done",
+      "time_s": 3.2,
+      "seen": {
+        "L:FIST + R:FIST": 71,
+        "L:FIST + R:relaxed": 21
+      }
+    },
+    {
+      "step": "Straight again",
+      "group": "steer 2 hands",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.5,
+      "seen": {
+        "L:FIST + R:FIST": 44
+      }
+    },
+    {
+      "step": "Only RIGHT hand",
+      "group": "left / right",
+      "ok": true,
+      "reason": "done",
+      "time_s": 37.0,
+      "seen": {
+        "L:FIST + R:FIST": 836,
+        "L:FIST + R:relaxed": 121,
+        "R:FIST": 57,
+        "L:relaxed + R:FIST": 42
+      }
+    },
+    {
+      "step": "Right hand: turn LEFT",
+      "group": "steer 1 hand",
+      "ok": true,
+      "reason": "done",
+      "time_s": 9.8,
+      "seen": {
+        "R:FIST": 277
+      }
+    },
+    {
+      "step": "Right hand: turn RIGHT",
+      "group": "steer 1 hand",
+      "ok": true,
+      "reason": "done",
+      "time_s": 8.7,
+      "seen": {
+        "R:FIST": 173,
+        "no hands": 34,
+        "R:OPEN": 30,
+        "R:relaxed": 11
+      }
+    },
+    {
+      "step": "Only LEFT hand",
+      "group": "left / right",
+      "ok": true,
+      "reason": "done",
+      "time_s": 14.5,
+      "seen": {
+        "R:FIST": 272,
+        "L:FIST + R:FIST": 78,
+        "L:FIST": 58,
+        "L:relaxed + R:FIST": 2
+      }
+    },
+    {
+      "step": "Left hand: turn LEFT",
+      "group": "steer 1 hand",
+      "ok": false,
+      "reason": "time ran out",
+      "time_s": 40.0,
+      "seen": {
+        "L:FIST": 532,
+        "R:FIST": 485,
+        "L:relaxed": 40,
+        "no hands": 25
+      }
+    },
+    {
+      "step": "Left hand: turn RIGHT",
+      "group": "steer 1 hand",
+      "ok": true,
+      "reason": "done",
+      "time_s": 2.3,
+      "seen": {
+        "R:FIST": 65
+      }
+    },
+    {
+      "step": "GAS (go faster)",
+      "group": "pedals",
+      "ok": true,
+      "reason": "done",
+      "time_s": 2.0,
+      "seen": {
+        "L:FIST + R:FIST": 53,
+        "L:FIST + R:relaxed": 6
+      }
+    },
+    {
+      "step": "BRAKE (stop)",
+      "group": "pedals",
+      "ok": true,
+      "reason": "done",
+      "time_s": 2.0,
+      "seen": {
+        "L:OPEN + R:OPEN": 59
+      }
+    },
+    {
+      "step": "COAST (no gas)",
+      "group": "pedals",
+      "ok": true,
+      "reason": "done",
+      "time_s": 2.0,
+      "seen": {
+        "L:2 FINGERS + R:3 FINGERS": 37,
+        "L:relaxed + R:3 FINGERS": 15,
+        "L:3 FINGERS + R:3 FINGERS": 7
+      }
+    },
+    {
+      "step": "GAS with one hand",
+      "group": "pedals",
+      "ok": true,
+      "reason": "done",
+      "time_s": 5.0,
+      "seen": {
+        "L:FIST": 60,
+        "no hands": 44,
+        "R:relaxed": 18,
+        "R:FIST": 16
+      }
+    },
+    {
+      "step": "DRIVE gear",
+      "group": "gears",
+      "ok": true,
+      "reason": "done",
+      "time_s": 3.2,
+      "seen": {
+        "L:relaxed + R:relaxed": 78,
+        "L:relaxed + R:THUMB UP": 12,
+        "L:THUMB UP + R:THUMB UP": 1
+      }
+    },
+    {
+      "step": "REVERSE gear",
+      "group": "gears",
+      "ok": true,
+      "reason": "done",
+      "time_s": 2.1,
+      "seen": {
+        "L:FIST + R:FIST": 46,
+        "L:relaxed + R:relaxed": 9,
+        "L:FIST + R:relaxed": 2,
+        "L:relaxed + R:THUMB DOWN": 2
+      }
+    },
+    {
+      "step": "DRIVE again",
+      "group": "gears",
+      "ok": true,
+      "reason": "done",
+      "time_s": 0.0,
+      "seen": {
+        "L:THUMB UP + R:THUMB UP": 1
+      }
+    },
+    {
+      "step": "HANDBRAKE",
+      "group": "extras",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.5,
+      "seen": {
+        "L:2 FINGERS + R:2 FINGERS": 45
+      }
+    },
+    {
+      "step": "NITRO",
+      "group": "extras",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.5,
+      "seen": {
+        "L:3 FINGERS + R:3 FINGERS": 45
+      }
+    },
+    {
+      "step": "Quick test 1 of 10: COAST",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 17.5,
+      "seen": {
+        "L:FIST + R:FIST": 245,
+        "L:OPEN + R:OPEN": 123,
+        "no hands": 117,
+        "L:relaxed + R:OPEN": 35
+      }
+    },
+    {
+      "step": "Quick test 2 of 10: BRAKE",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.0,
+      "seen": {
+        "L:OPEN + R:OPEN": 31
+      }
+    },
+    {
+      "step": "Quick test 3 of 10: TURN RIGHT",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.6,
+      "seen": {
+        "L:FIST + R:FIST": 32,
+        "L:FIST + R:relaxed": 12,
+        "L:FIST": 1
+      }
+    },
+    {
+      "step": "Quick test 4 of 10: TURN LEFT",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.0,
+      "seen": {
+        "L:FIST + R:FIST": 27
+      }
+    },
+    {
+      "step": "Quick test 5 of 10: BRAKE",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.3,
+      "seen": {
+        "L:OPEN + R:OPEN": 31,
+        "L:FIST + R:FIST": 3,
+        "L:FIST + R:OPEN": 1
+      }
+    },
+    {
+      "step": "Quick test 6 of 10: HANDBRAKE",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.1,
+      "seen": {
+        "L:2 FINGERS + R:2 FINGERS": 28
+      }
+    },
+    {
+      "step": "Quick test 7 of 10: COAST",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.0,
+      "seen": {
+        "L:2 FINGERS + R:relaxed": 29
+      }
+    },
+    {
+      "step": "Quick test 8 of 10: BRAKE",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.0,
+      "seen": {
+        "L:OPEN + R:OPEN": 29
+      }
+    },
+    {
+      "step": "Quick test 9 of 10: GAS",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 1.0,
+      "seen": {
+        "L:FIST + R:FIST": 29
+      }
+    },
+    {
+      "step": "Quick test 10 of 10: TURN LEFT",
+      "group": "quick test",
+      "ok": true,
+      "reason": "done",
+      "time_s": 15.0,
+      "seen": {
+        "L:FIST + R:FIST": 324,
+        "L:relaxed + R:FIST": 45,
+        "L:OPEN + R:OPEN": 24,
+        "L:FIST + R:relaxed": 20
+      }
+    }
+  ]
+}
